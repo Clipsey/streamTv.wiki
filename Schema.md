@@ -49,16 +49,17 @@
 + index on `friend_one_id`
 + index on `friend_two_id`
 
+
 ## `Videos`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `owner`              | integer   | not null, indexed, foreign key |
+| `owner_id`           | integer   | not null, indexed, foreign key |
 | `views`              | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `owner` references `users`
++ `owner_id` references `users`
 + index on `owner`
 
 
@@ -77,7 +78,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `tag_id`             | integer   | not null                       |
-| `user_id`            | string    | not null                       |
+| `user_id`            | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -113,18 +114,29 @@
 | `updated_at`         | datetime  | not null                       |
 
 
-
 ## `CategoriesTags`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `category_id`        | integer   | not null, indexed, foreign key |
 | `name`               | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `category_id` references `Categories`
-+ index on `category_id`
+
+## `TagsToCategories`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `tag_id`             | integer   | not null                       |
+| `category_id`        | integer   | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `tag_id` references `users`
++ `category_id` references `categories`
++ index on `tag_id`
++ index on `category_id
+
 
 
 ## `CategoriesBroadcasters`
@@ -156,19 +168,17 @@
 + index on `category_id`
 + index on `follower_id`
 
+
 ## `HomepageChannels`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `broadcaster_id`        | integer   | not null, indexed, foreign key |
-| `follower_id`        | integer   | not null, indexed, foreign key |
+| `broadcaster_id`     | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `category_id` references `Categories`
-+ `follower_id` references `Users`
-+ index on `category_id`
-+ index on `follower_id`
++ `broadcaster_id` references `Categories`
++ index on `broadcaster_id`
 
 
 Bits/Loot-Inventory Bonus
