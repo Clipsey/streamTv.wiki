@@ -7,6 +7,7 @@
 | `preferred_quality` | string    | not null                  |
 | `language`          | string    | not null                  |
 | `broadcast_status`  | string    | not null                  |
+| `homepage_status`   | bool      | not null                  |
 | `theme_preference`  | string    | not null                  |
 | `stream_title`      | string    | not null                  |
 | `stream_category`   | string    | not null                  |
@@ -53,6 +54,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `owner`              | integer   | not null, indexed, foreign key |
+| `views`              | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -106,6 +108,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `viewers`            | integer   | not null                       |
+| `homepage_status`    | bool      | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -153,6 +156,19 @@
 + index on `category_id`
 + index on `follower_id`
 
+## `HomepageChannels`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `broadcaster_id`        | integer   | not null, indexed, foreign key |
+| `follower_id`        | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `category_id` references `Categories`
++ `follower_id` references `Users`
++ index on `category_id`
++ index on `follower_id`
 
 
 Bits/Loot-Inventory Bonus
