@@ -12,6 +12,7 @@
 | `stream_title`      | string    | not null                  |
 | `stream_category`   | string    | not null                  |
 | `viewers`           | integer   | not null                  |
+| `profile_picture`   | string    |                           |
 | `password_digest`   | string    | not null                  |
 | `session_token`     | string    | not null, indexed, unique |
 | `created_at`        | datetime  | not null                  |
@@ -109,6 +110,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `viewers`            | integer   | not null                       |
+| `picture`            | string    | not null                       |
 | `homepage_status`    | bool      | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
