@@ -6,7 +6,7 @@ Welcome to the streamTv wiki!
 
 * MVP List
 
-* Schema
+* [Schema](https://github.com/Clipsey/streamTv/wiki/Schema)
 
 * Sample State
 
