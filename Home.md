@@ -1,15 +1,15 @@
 Welcome to the streamTv wiki!
 
 ***
-[streamTv Live](https://github.com/Clipsey/streamTv/wiki/)
+[StreamTv Live](https://github.com/Clipsey/streamTv/wiki/)
 
 
-MVP List
+* MVP List
 
-Schema
+* Schema
 
-Sample State
+* Sample State
 
-Frontend Routes and Components
+* Frontend Routes and Components
 
-Backend Routes
+* Backend Routes
