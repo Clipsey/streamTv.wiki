@@ -8,7 +8,7 @@ Welcome to the streamTv wiki!
 
 * [Schema](https://github.com/Clipsey/streamTv/wiki/Schema)
 
-* Sample State
+* [State](https://github.com/Clipsey/streamTv/wiki/State)
 
 * Frontend Routes and Components
 
