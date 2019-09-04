@@ -171,16 +171,4 @@
 + index on `follower_id`
 
 
-## `HomepageChannels`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `broadcaster_id`     | integer   | not null, indexed, foreign key |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
-
-+ `broadcaster_id` references `Categories`
-+ index on `broadcaster_id`
-
-
 Bits/Loot-Inventory Bonus
