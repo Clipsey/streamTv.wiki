@@ -1,0 +1,30 @@
+# MVP List
+
+StreamTv (Name to be decided), a twitch.tv clone, is a web application where users can upload a live stream of themselves, or their screen, (or anything video uploaded through RTMP) for others to watch.
+
+### 1. Hosting on Heroku
+
+### 2. New account creation, login, and guest/demo login
+  + Users can sign up, sign in, log out
+  + Users can use a demo login to try the site
+  + Users can't use certain features without logging in (Uploading, following, etc...)
+
+### 3. Upload/Channel
+  + Logged in users can upload to their channel
+  + A users channel will display their continuous video feed
+  + A users channel will display their total 'viewers'
+  + A users channel may have bio information
+
+### 4. Followers
+  + Users can follow other users, allowing a sidebar to display followed channels
+  + Users can see who is following them, and who they are following
+
+### 5. Categories/Search
+  + Categories are displayed at at an index page, with the tags for each category, and the viewers of each category.
+  + Users can search using a search bar for certain categories and channels.
+
+### 6. VODs
+  + Users stream is saved as a VOD (Video on Demand), allowing playback of the stream as a video.
+  + Limited to one video of a certain length (Monetary Limits, speculation)
+
+### 7. Production README 
