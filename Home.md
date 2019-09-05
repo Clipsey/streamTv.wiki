@@ -4,7 +4,7 @@ Welcome to the streamTv wiki!
 [StreamTv Live](https://github.com/Clipsey/streamTv/wiki/)
 
 
-* MVP List
+* [MVP List](https://github.com/Clipsey/streamTv/wiki/MVPs)
 
 * [Schema](https://github.com/Clipsey/streamTv/wiki/Schema)
 
