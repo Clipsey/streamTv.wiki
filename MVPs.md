@@ -22,6 +22,7 @@ StreamTv (Name to be decided), a twitch.tv clone, is a web application where use
 
 ### 5. Categories/Search
   + Categories are displayed at at an index page, with the tags for each category, and the viewers of each category.
+  + Within each category is a list of users streaming in that category.
   + Users can search using a search bar for certain categories and channels.
 
 ### 6. VODs
