@@ -9,7 +9,7 @@ StreamTv (Name to be decided), a twitch.tv clone, is a web application where use
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (Uploading, following, etc...)
 
-### 3. Upload/Channel
+### 3. Upload/Channel (4 Days)
   + Logged in users can upload to their channel
   + A users channel will display their continuous video feed
   + A users channel will display their total 'viewers'
@@ -17,16 +17,21 @@ StreamTv (Name to be decided), a twitch.tv clone, is a web application where use
   + A users channel may have related tags
 
 ### 4. Followers
-  + Users can follow other users, allowing a sidebar to display followed channels
-  + Users can see who is following them, and who they are following
+  + Registered users can follow other users, allowing a sidebar to display followed channels
+  + Registered users can see who is following them, and who they are following
 
 ### 5. Categories/Search
   + Categories are displayed at at an index page, with the tags for each category, and the viewers of each category.
   + Within each category is a list of users streaming in that category.
   + Users can search using a search bar for certain categories and channels.
 
-### 6. VODs
+### 6. Live Chat
+  + Users have a live chat unique to each user's channel page
+  + Registered users can chat with other users through the live chat app
+
+### 7. Production README 
+
+### 8. VODs - Bonus
   + Users stream is saved as a VOD (Video on Demand), allowing playback of the stream as a video.
   + Limited to one video of a certain length (Monetary Limits, speculation)
 
-### 7. Production README 
