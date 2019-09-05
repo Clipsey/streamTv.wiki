@@ -14,6 +14,7 @@ StreamTv (Name to be decided), a twitch.tv clone, is a web application where use
   + A users channel will display their continuous video feed
   + A users channel will display their total 'viewers'
   + A users channel may have bio information
+  + A users channel may have related tags
 
 ### 4. Followers
   + Users can follow other users, allowing a sidebar to display followed channels
