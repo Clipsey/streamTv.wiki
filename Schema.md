@@ -4,11 +4,9 @@
 | `id`                | integer   | not null, primary key     |
 | `username`          | string    | not null, indexed, unique |
 | `email`             | string    | not null, indexed, unique |
-| `preferred_quality` | string    | not null                  |
 | `language`          | string    | not null                  |
 | `broadcast_status`  | string    | not null                  |
 | `homepage_status`   | bool      | not null                  |
-| `theme_preference`  | string    | not null                  |
 | `stream_title`      | string    | not null                  |
 | `stream_category`   | string    | not null                  |
 | `viewers`           | integer   | not null                  |
@@ -22,7 +20,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
   
-## `Followers`
+## `followers`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -36,7 +34,7 @@
 + index on `followed_id`
 + index on `follower_id`
 
-## `Friends`
+## `friends`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -51,7 +49,7 @@
 + index on `friend_two_id`
 
 
-## `Videos`
+## `videos`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -64,7 +62,7 @@
 + index on `owner`
 
 
-## `StreamTags`
+## `streamTags`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -74,7 +72,7 @@
 
 
 
-## `TagsToUsers`
+## `tagsToUsers`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -89,7 +87,7 @@
 + index on `user_id
 
 
-## `Subscriptions`
+## `subscriptions`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -104,7 +102,7 @@
 + index on `subscribee_id`
 
 
-## `Categories`
+## `categories`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -116,7 +114,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 
-## `CategoriesTags`
+## `categoriesTags`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -125,7 +123,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 
-## `TagsToCategories`
+## `tagsToCategories`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -141,7 +139,7 @@
 
 
 
-## `CategoriesBroadcasters`
+## `categoriesBroadcasters`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -156,7 +154,7 @@
 + index on `broadcaster_id`
 
 
-## `CategoriesFollowers`
+## `categoriesFollowers`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
