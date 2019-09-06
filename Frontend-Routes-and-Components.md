@@ -39,3 +39,7 @@ The following routes, defined in `App`, will render components after the Navbar 
     + `Channel`
       + `ChannelViewers`
       + `ChannelTags`
++ `/settings/profile`
+  + `ProfilePictureUpload`
+  + `ProfileBannerUpload`
+  + `ChannelSettings`
