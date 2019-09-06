@@ -16,17 +16,17 @@ StreamTv (Name to be decided), a twitch.tv clone, is a web application where use
   + A users channel may have bio information
   + A users channel may have related tags
 
-### 4. Followers
+### 4. Followers (2 Days)
   + Registered users can follow other users, allowing a sidebar to display followed channels
   + Registered users can see who is following them, and who they are following
   + CRUD (Creation, Reading, Updating, Deleting) Following List.
 
-### 5. Categories/Search
+### 5. Categories/Search (3 Days)
   + Categories are displayed at at an index page, with the tags for each category, and the viewers of each category.
   + Within each category is a list of users streaming in that category.
   + Users can search using a search bar for certain categories and channels.
 
-### 6. Live Chat
+### 6. Live Chat (4 Days)
   + Users have a live chat unique to each user's channel page
   + Registered users can chat with other users through the live chat app
 
