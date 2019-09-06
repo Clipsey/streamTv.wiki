@@ -19,6 +19,7 @@ StreamTv (Name to be decided), a twitch.tv clone, is a web application where use
 ### 4. Followers
   + Registered users can follow other users, allowing a sidebar to display followed channels
   + Registered users can see who is following them, and who they are following
+  + CRUD (Creation, Reading, Updating, Deleting) Following List.
 
 ### 5. Categories/Search
   + Categories are displayed at at an index page, with the tags for each category, and the viewers of each category.
