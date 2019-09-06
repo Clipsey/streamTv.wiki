@@ -3,27 +3,39 @@ Our components are organized as follows:
 + `Root`
   + `App`
     + `NavBar`
-    + (main component g
-    + `Footer`
+    + `SideBar`
+    + (main component)
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 + `/`
-  + `Splash`
-+ `/login`
-  + `SessionForm`
-+ `/signup`
-  + `SessionForm`
-+ `/feed`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
-+ `/users/:userId`
-  + `ProfileComponent`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
-+ `/chirps/new`
-  + `ChirpForm`
-+ `/chirps/:chirpId`
-  + `ChirpShow`
-+ `/chirps/:chirpId/edit`
-  + `ChirpForm`
+  + `HomeChannelStream`
+  + `RecommendedLiveChannels`
+  + `RecommendedCategories`
+  + `RecommendedSpecificChannels`
++ `/directory`
+  + `FiltersCategory`
+  + `CategoryList`
+    + `Category`
+      + `CategoryTags`
+      + `CategoryViewers`
++ `/directory/:CategoryName`
+  + `CategoryBanner`
+  + `FiltersChannel`
+  + `ChannelList`
+    + `Channel`
+      + `ChannelViewers`
+      + `ChannelTags`
++ `/:ChannelName`
+  + `StreamSection`
+    + `ChannelNavBar`
+    + `StreamBox`
+      + `PlaySoundQualityElements`
+    + `StreamInfo`
+      + `StreamTags`
+    + `UserBioInfo`  
++ `/directory/following`
+  + `LiveFollowingChannelList`
+    + `Channel`
+      + `ChannelViewers`
+      + `ChannelTags`+ `/chirps/new`
