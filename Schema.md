@@ -59,7 +59,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `owner_id` references `users`
-+ index on `owner`
++ index on `owner_id`
 
 
 ## `streamTags`
@@ -81,7 +81,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `tag_id` references `users`
++ `tag_id` references `streamTags`
 + `user_id` references `users`
 + index on `tag_id`
 + index on `user_id
@@ -132,7 +132,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `tag_id` references `users`
++ `tag_id` references `categoriesTags`
 + `category_id` references `categories`
 + index on `tag_id`
 + index on `category_id
@@ -148,8 +148,8 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `category_id` references `Categories`
-+ `broadcaster_id` references `Users`
++ `category_id` references `categories`
++ `broadcaster_id` references `users`
 + index on `category_id`
 + index on `broadcaster_id`
 
@@ -163,8 +163,8 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `category_id` references `Categories`
-+ `follower_id` references `Users`
++ `category_id` references `categories`
++ `follower_id` references `followers`
 + index on `category_id`
 + index on `follower_id`
 
