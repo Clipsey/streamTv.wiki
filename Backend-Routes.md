@@ -10,7 +10,7 @@
 + `GET /api/users` - returns the channels of a given category, the channels a given user follows, or recommended home page channels, depending on request data. Also returns the channel tags associated with each channel.
 + `POST /api/users` - user sign up
 + `GET /api/users/:user_id` - get user information for a given channel, includes bio, viewers, tags, etc.
-+ `UPDATE /api/users/` - updates the current user's bio information
++ `PATCH /api/users/` - updates the current user's bio information
 
 ### `session`
 + `POST /api/session` - log in
