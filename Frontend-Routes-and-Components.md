@@ -38,4 +38,4 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `LiveFollowingChannelList`
     + `Channel`
       + `ChannelViewers`
-      + `ChannelTags`+ `/chirps/new`
+      + `ChannelTags`
