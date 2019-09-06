@@ -12,4 +12,4 @@ Welcome to the streamTv wiki!
 
 * [Frontend Routes and Components](https://github.com/Clipsey/streamTv/wiki/Frontend-Routes-and-Components)
 
-* Backend Routes
+* [Backend Routes](https://github.com/Clipsey/streamTv/wiki/Backend-Routes)
