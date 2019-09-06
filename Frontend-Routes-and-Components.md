@@ -6,7 +6,7 @@ Our components are organized as follows:
     + `SideBar`
     + (main component)
 
-The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
+The following routes, defined in `App`, will render components after the Navbar and to the right of the SideBar.
 
 + `/`
   + `HomeChannelStream`
