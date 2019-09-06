@@ -10,6 +10,6 @@ Welcome to the streamTv wiki!
 
 * [State](https://github.com/Clipsey/streamTv/wiki/State)
 
-* Frontend Routes and Components
+* [Frontend Routes and Components](https://github.com/Clipsey/streamTv/wiki/Frontend-Routes-and-Components)
 
 * Backend Routes
