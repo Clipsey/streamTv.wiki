@@ -4,7 +4,7 @@ StreamTv (Name to be decided), a twitch.tv clone, is a web application where use
 
 ### 1. Hosting on Heroku
 
-### 2. New account creation, login, and guest/demo login
+### 2. New account creation, login, and guest/demo login (2 Days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (Uploading, following, etc...)
