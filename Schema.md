@@ -11,6 +11,7 @@
 | `stream_category`   | string    | not null                  |
 | `viewers`           | integer   | not null                  |
 | `profile_picture`   | string    |                           |
+| `stream_key`        | string    | not null                  |
 | `password_digest`   | string    | not null                  |
 | `session_token`     | string    | not null, indexed, unique |
 | `created_at`        | datetime  | not null                  |
