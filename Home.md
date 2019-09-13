@@ -1,4 +1,4 @@
-Welcome to the streamTv wiki!
+Welcome to the [streamTv](https://twitch-copy.herokuapp.com/) wiki!
 
 ***
 [StreamTv Live](https://github.com/Clipsey/streamTv/wiki/)
